@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalogue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <h1 class="logo">TechStore</h1>
+            <nav class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search products...">
+            </nav>
+            <div class="cart">Cart: <span id="cartCount">0</span></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="phone">Phones</button>
+            <button class="filter-btn" data-category="laptop">Laptops</button>
+        </section>
+
+        <section class="product-grid" id="productGrid">
+            <article class="product-card" data-category="phone">
+                <div class="badge">New</div>
+                <div class="img-placeholder">📱</div>
+                <h3>iPhone 17 Pro</h3>
+                <p class="price">$999</p>
+                <button class="buy-btn">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-category="laptop">
+                <div class="img-placeholder">💻</div>
+                <h3>MacBook Pro M4</h3>
+                <p class="price">$1199</p>
+                <button class="buy-btn">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-category="phone">
+                <div class="img-placeholder">📱</div>
+                <h3>Samsung Galaxy S23</h3>
+                <p class="price">$850</p>
+                <button class="buy-btn">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-category="laptop">
+                <div class="img-placeholder">💻</div>
+                <h3>Dell XPS 13</h3>
+                <p class="price">$1050</p>
+                <button class="buy-btn">Add to Cart</button>
+            </article>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 Web Design Task. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
